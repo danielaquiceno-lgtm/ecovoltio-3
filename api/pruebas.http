@@ -61,3 +61,4 @@ Content-Type: application/json
 
 ### 9. Eliminar el PR009 (204)
 DELETE http://localhost:3001/api/productos/PR009
+# Validación de endpoints realizada por Daniela Arango
