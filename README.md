@@ -22,3 +22,6 @@ cd api
 npm install
 npm run crear-bd
 npm run dev
+
+## Integrantes y aportes
+- **Daniela Arango:** Revisión de interfaz en `front`, apoyo en pruebas/documentación de `api` y registro de aportes del equipo.
